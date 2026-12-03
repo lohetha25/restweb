@@ -1,0 +1,43 @@
+{% extends 'restaurant/base.html' %}
+
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Welcome to Spice Garden</h1>
+
+        <h2>Experience the Taste of Tradition</h2>
+
+        <p>
+            Enjoy delicious food prepared with fresh
+            ingredients and authentic flavours.
+        </p>
+
+        <a href="{% url 'menu' %}" class="btn">
+            Explore Our Menu
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="about">
+
+    <h2>About Our Restaurant</h2>
+
+    <p>
+        Spice Garden is a place where taste meets
+        tradition. We serve delicious food prepared
+        with love, quality ingredients and care.
+        Visit us to experience unforgettable flavours
+        and wonderful hospitality.
+    </p>
+
+</section>
+
+{% endblock %}

@@ -1,0 +1,51 @@
+{% extends 'restaurant/base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="page-title">
+    <h1>Our Administration</h1>
+    <p>Meet the people behind our success</p>
+</section>
+
+<section class="staff-container">
+
+    <div class="staff-card">
+        <img src="{% static 'restaurant/images/person1.jpg.jpeg' %}" alt="Staff 1">
+        <h3>Staff Member 1</h3>
+        <p>Restaurant Manager</p>
+    </div>
+
+    <div class="staff-card">
+        <img src="{% static 'restaurant/images/person2.jpg.jpeg' %}" alt="Staff 2">
+        <h3>Staff Member 2</h3>
+        <p>Head Chef</p>
+    </div>
+
+    <div class="staff-card">
+        <img src="{% static 'restaurant/images/person3.jpg.jpeg' %}" alt="Staff 3">
+        <h3>Staff Member 3</h3>
+        <p>Assistant Chef</p>
+    </div>
+
+    <div class="staff-card">
+        <img src="{% static 'restaurant/images/person4.jpg.jpeg' %}" alt="Staff 4">
+        <h3>Staff Member 4</h3>
+        <p>Receptionist</p>
+    </div>
+
+    <div class="staff-card">
+        <img src="{% static 'restaurant/images/person5.jpg.jpeg' %}" alt="Staff 5">
+        <h3>Staff Member 5</h3>
+        <p>Service Manager</p>
+    </div>
+
+    <div class="staff-card">
+        <img src="{% static 'restaurant/images/person6.jpg.jpeg' %}" alt="Staff 6">
+        <h3>Staff Member 6</h3>
+        <p>Restaurant Staff</p>
+    </div>
+
+</section>
+
+{% endblock %}
